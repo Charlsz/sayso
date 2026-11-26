@@ -106,7 +106,10 @@ header {
 
 header nav {
   display: flex;
-  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px 18px;
+  max-width: 18rem;
 }
 
 header nav a {
@@ -288,6 +291,16 @@ footer {
 @media (max-width: 720px) {
   .wrap {
     width: min(1040px, calc(100% - 32px));
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+  header nav {
+    max-width: none;
+    justify-content: flex-start;
   }
 
   h1 {
