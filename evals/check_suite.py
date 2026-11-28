@@ -264,6 +264,8 @@ def main(argv: list[str]) -> int:
     lines, problems, scored = score_run(data["evals"], run)
     print(f"Run file: {argv[1]}")
     print(f"Model: {run.get('model', 'not recorded')}; settings: {run.get('settings', 'not recorded')}; runs: {run.get('runs', 'not recorded')}")
+    if isinstance(run.get("with_adhd"), dict):
+        print("with_adhd answers are present and are not scored by this checker.")
     for line in lines:
         print(line)
     if problems:
