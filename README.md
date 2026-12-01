@@ -1,6 +1,6 @@
 # Sayso
 
-Sayso is an open-source [Agent Skill](https://agentskills.io/specification) for Cursor, Claude Code, Codex, and OpenCode. It helps the model decide what the reader needs to be able to do or know, then write to that. It does not guarantee a better answer. The October 27, 2026 comparison was mixed: 10 wins, 24 ties, 1 regression.
+Sayso is an open-source [Agent Skill](https://agentskills.io/specification) for Cursor, Claude Code, Codex, and OpenCode. It helps the model decide what the reader needs to be able to do or know, then write to that. It does not guarantee a better answer. The October 27, 2026 comparison was mixed: 10 wins, 24 ties, 1 regression, and 2 unclear.
 
 ## Install
 
